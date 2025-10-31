@@ -1,0 +1,27 @@
+{
+    "products" : [{
+        "id": 1,
+        "img" : "https://www.musinsa.com/products/2653651",
+        "title" : "Product 1",
+        "price" : 39200,
+        "size" : ["S", "M", "L", "XL", "2XL"],
+        "new" : true,
+        "stock" : 15
+    }, {
+        "id": 2,
+        "img" : "https://www.musinsa.com/products/5158591",
+        "title" : "Product 2",
+        "price" : 39200,
+        "size" : ["S", "M", "L", "XL", "2XL"],
+        "new" : true,
+        "stock" : 15
+    }, {
+        "id": 3,
+        "img" : "https://www.musinsa.com/products/5158590",
+        "title" : "Product 3",
+        "price" : 39200,
+        "size" : ["S", "M", "L", "XL", "2XL"],
+        "new" : true,
+        "stock" : 15
+    }]
+}
